@@ -1,222 +1,273 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Easycom Telecom — Proposta de Investimento</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, Helvetica, sans-serif;
-        }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Easycom Telecom — Proposta de Investimento</title>
 
-        body {
-            background: #f4f6f9;
-            color: #1a1a1a;
-            line-height: 1.6;
-        }
+<style>
+    body {
+        margin: 0;
+        font-family: "Inter", sans-serif;
+        background: #ffffff;
+        color: #222;
+    }
 
-        header {
-            background: #1b4df0;
-            color: #fff;
-            padding: 30px 20px;
-            text-align: center;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-        }
+    /* ===== Header ===== */
+    header {
+        width: 100%;
+        padding: 20px 0;
+        display: flex;
+        justify-content: center;
+        background: #fff;
+        border-bottom: 1px solid #eee;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
 
-        header h1 {
-            font-size: 2rem;
-            font-weight: bold;
-            letter-spacing: 1px;
-        }
+    nav {
+        display: flex;
+        gap: 30px;
+        font-size: 15px;
+        font-weight: 500;
+        color: #444;
+    }
 
-        .container {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
-        }
+    nav a {
+        color: #444;
+        text-decoration: none;
+    }
 
-        section {
-            background: #fff;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-        }
+    nav a:hover {
+        color: #0053ff;
+    }
 
-        section h2 {
-            margin-bottom: 15px;
-            color: #1b4df0;
-        }
+    /* ===== Hero ===== */
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 15px;
-        }
+    .hero h1 {
+        font-size: 42px;
+        font-weight: 800;
+        color: #111;
+    }
 
-        .card {
-            background: #f7f9ff;
-            padding: 15px;
-            border-radius: 8px;
-            border-left: 4px solid #1b4df0;
-        }
+    .hero p {
+        margin-top: 10px;
+        font-size: 18px;
+        color: #555;
+    }
 
-        ul {
-            margin-left: 20px;
-        }
+    /* ===== Section titles ===== */
+    .section-title {
+        text-align: center;
+        font-size: 34px;
+        font-weight: 700;
+        margin-top: 80px;
+        margin-bottom: 40px;
+    }
 
-        .cta {
-            background: #1b4df0;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            border-radius: 10px;
-            margin-top: 20px;
-        }
+    /* ===== Cards grid ===== */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 40px;
+        max-width: 1100px;
+        margin: auto;
+        padding: 0 20px;
+    }
 
-        .cta a {
-            display: inline-block;
-            background: #fff;
-            color: #1b4df0;
-            padding: 12px 25px;
-            margin-top: 15px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: 0.3s;
-        }
+    .card {
+        background: #fff;
+        border-radius: 14px;
+        padding: 30px 25px;
+        text-align: center;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        transition: 0.2s;
+    }
 
-        .cta a:hover {
-            background: #e8ecff;
-        }
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 26px rgba(0,0,0,0.08);
+    }
 
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #777;
-            margin-top: 20px;
-        }
-    </style>
+    .icon {
+        font-size: 42px;
+        margin-bottom: 15px;
+        color: #14c972; /* Verde Easycom */
+    }
+
+    .card h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    .card p {
+        font-size: 15px;
+        color: #555;
+        line-height: 1.5;
+    }
+
+    /* ===== Call to action ===== */
+    .cta {
+        text-align: center;
+        margin: 80px 20px;
+    }
+
+    .cta button {
+        background: linear-gradient(135deg, #0053ff, #8a2be2);
+        color: #fff;
+        padding: 16px 40px;
+        border: none;
+        border-radius: 40px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .cta button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    footer {
+        text-align: center;
+        padding: 30px;
+        color: #666;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Easycom Telecomunicações</h1>
-    <p>Proposta de Investimento — Zona Leste de Manaus</p>
+    <nav>
+        <strong style="margin-right: 40px; color:#000;">EASYCOM TELECOM</strong>
+        <a href="#oportunidade">Oportunidade</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#mercado">Mercado</a>
+        <a href="#financeiro">Investimento</a>
+        <a href="#contato">Contato</a>
+    </nav>
 </header>
 
-<div class="container">
+<section class="hero">
+    <h1>Proposta de Investimento — Easycom Telecom</h1>
+    <p>Internet 100% fibra óptica com atendimento humanizado para a Zona Leste de Manaus.</p>
+</section>
 
-    <!-- Oportunidade -->
-    <section>
-        <h2>1. A Oportunidade</h2>
-        <p>A Easycom Telecom é um provedor de internet focado em alta velocidade, estabilidade e atendimento humanizado, atuando na Zona Leste de Manaus utilizando infraestrutura de Rede Neutra (Amazon Net).</p>
+<!-- OPORTUNIDADE -->
+<h2 class="section-title" id="oportunidade">A Oportunidade</h2>
+<div class="grid">
 
-        <div class="grid" style="margin-top:20px;">
-            <div class="card"><strong>O que buscamos:</strong><br> Investimento em capital de giro e reserva operacional.</div>
-            <div class="card"><strong>Valor solicitado:</strong><br> R$ 15.000,00</div>
-            <div class="card"><strong>Objetivo (2 anos):</strong><br> 1.000 clientes ativos</div>
-            <div class="card"><strong>Diferencial:</strong><br> Atendimento humanizado e SLA de 24h</div>
-        </div>
-    </section>
+    <div class="card">
+        <div class="icon">📍</div>
+        <h3>Zona Leste de Manaus</h3>
+        <p>Mercado com mais de 494 mil habitantes e demanda crescente por conectividade estável.</p>
+    </div>
 
-    <!-- Mercado -->
-    <section>
-        <h2>2. Mercado e Segmento</h2>
-        <p>Atuação no maior polo populacional de Manaus, com alto potencial de penetração em fibra óptica.</p>
+    <div class="card">
+        <div class="icon">⚡</div>
+        <h3>Modelo Rede Neutra</h3>
+        <p>Uso da rede Amazon Net reduz custos e acelera a expansão.</p>
+    </div>
 
-        <ul>
-            <li>Segmento-alvo: Pequenas empresas e residências.</li>
-            <li>População total da área: ~494.319 pessoas.</li>
-            <li>Concorrência: Oi, Vivo, Tim e ISPs locais.</li>
-            <li>Planos entre R$ 89,90 e R$ 149,90.</li>
-        </ul>
-
-        <h3 style="margin-top:20px;">Vantagens Competitivas:</h3>
-        <ul>
-            <li>Desconto de 10% para pagamentos antecipados.</li>
-            <li>Rede 100% fibra óptica (FTTH).</li>
-            <li>Baixa latência e alta estabilidade.</li>
-            <li>Atendimento local humanizado.</li>
-        </ul>
-    </section>
-
-    <!-- Modelo de Negócios -->
-    <section>
-        <h2>3. Modelo de Negócios</h2>
-
-        <h3>3.1 Recursos e Atividades</h3>
-        <ul>
-            <li>Rede Neutra Amazon Net</li>
-            <li>Instalação e suporte técnico</li>
-            <li>Receitas via assinaturas e upgrades</li>
-        </ul>
-
-        <h3 style="margin-top:20px;">3.2 Estrutura de Custos</h3>
-        <ul>
-            <li><strong>Fixos:</strong> R$ 4.518,00 (rede neutra, suporte, vendedor)</li>
-            <li><strong>Variáveis:</strong> ONU, roteador, patch cord, drop óptico</li>
-        </ul>
-
-        <h3 style="margin-top:20px;">3.3 Canais e Relacionamento</h3>
-        <ul>
-            <li>WhatsApp, YouTube, Instagram, Facebook</li>
-            <li>Indicações locais</li>
-            <li>Atendimento humanizado e rápido</li>
-        </ul>
-    </section>
-
-    <!-- Equipe -->
-    <section>
-        <h2>4. Equipe e Parcerias</h2>
-
-        <h3>4.1 Liderança</h3>
-        <ul>
-            <li>Experiência: 3 anos em telecom</li>
-            <li>Foco em gestão técnica e suporte</li>
-        </ul>
-
-        <h3 style="margin-top:20px;">4.2 Parceria Estratégica</h3>
-        <ul>
-            <li><strong>Parceiro:</strong> Odair Dias / Amazon Net</li>
-            <li>Apoio logístico e fornecedores</li>
-            <li>Ponto físico disponível</li>
-            <li>Possibilidade de sociedade futura</li>
-        </ul>
-    </section>
-
-    <!-- Investimento -->
-    <section>
-        <h2>5. Projeção e Investimento</h2>
-
-        <h3>5.1 Alocação do Investimento (R$ 15.000)</h3>
-        <ul>
-            <li><strong>R$ 9.000,00</strong> — Reserva para rede neutra (3 meses)</li>
-            <li><strong>R$ 6.000,00</strong> — Capital de giro e marketing</li>
-        </ul>
-
-        <h3 style="margin-top:20px;">5.2 Crescimento Projetado</h3>
-        <ul>
-            <li>350 clientes no 1º ano</li>
-            <li>1.000 clientes no 2º ano</li>
-            <li>Receita mensal projetada: R$ 100.000 no 2º ano</li>
-        </ul>
-    </section>
-
-    <!-- CTA -->
-    <div class="cta">
-        <h2>Vamos Conversar?</h2>
-        <p>Gostaríamos de agendar uma reunião para apresentar o plano detalhado e discutir a proposta de investimento.</p>
-        <a href="#">Agendar Reunião</a>
+    <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Meta de 1.000 clientes</h3>
+        <p>Objetivo alcançável em até 24 meses com baixa estrutura inicial.</p>
     </div>
 
 </div>
 
+<!-- DIFERENCIAIS -->
+<h2 class="section-title" id="diferenciais">Nossos Diferenciais</h2>
+<div class="grid">
+
+    <div class="card">
+        <div class="icon">💬</div>
+        <h3>Atendimento Humanizado</h3>
+        <p>Proximidade, rapidez e foco em experiência do cliente.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>Suporte Técnico 24h</h3>
+        <p>SLA real de atendimento e resolução rápida de problemas.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🔌</div>
+        <h3>Fibra 100% FTTH</h3>
+        <p>Baixa latência e alta confiabilidade com estrutura moderna.</p>
+    </div>
+
+</div>
+
+<!-- MERCADO -->
+<h2 class="section-title" id="mercado">Mercado e Público-Alvo</h2>
+<div class="grid">
+
+    <div class="card">
+        <div class="icon">🏠</div>
+        <h3>Residências e Pequenas Empresas</h3>
+        <p>Segmento que mais cresce na região e com maior retenção.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">💸</div>
+        <h3>Planos Acessíveis</h3>
+        <p>De R$ 89,90 a R$ 149,90 — competitivos e rentáveis.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🏢</div>
+        <h3>Concorrência Fragmentada</h3>
+        <p>Espaço real para expansão com qualidade superior.</p>
+    </div>
+
+</div>
+
+<!-- INVESTIMENTO -->
+<h2 class="section-title" id="financeiro">Investimento Necessário</h2>
+<div class="grid">
+
+    <div class="card">
+        <div class="icon">💰</div>
+        <h3>Valor Solicitado</h3>
+        <p>R$ 15.000,00 — complementando R$ 20.000 já disponíveis.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">📈</div>
+        <h3>Crescimento Projetado</h3>
+        <p>Até R$ 100.000/mês em receita bruta ao final de 2 anos.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🧾</div>
+        <h3>Distribuição do Investimento</h3>
+        <p>R$ 9.000 para Rede Neutra • R$ 6.000 para giro e marketing.</p>
+    </div>
+
+</div>
+
+<!-- CALL TO ACTION -->
+<div class="cta" id="contato">
+    <button>Agendar Reunião com a Easycom Telecom</button>
+</div>
+
 <footer>
-    Easycom Telecomunicações — Zona Leste de Manaus
+    © 2025 Easycom Telecom — Todos os direitos reservados.
 </footer>
 
 </body>
