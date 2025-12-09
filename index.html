@@ -9,7 +9,7 @@
     body {
         margin: 0;
         font-family: "Inter", sans-serif;
-        background: #ffffff;
+        background: #f3f3f3; /* CINZA SUAVE (menos brilho, mais confortável) */
         color: #222;
     }
 
@@ -19,8 +19,8 @@
         padding: 20px 0;
         display: flex;
         justify-content: center;
-        background: #fff;
-        border-bottom: 1px solid #eee;
+        background: #ffffff;
+        border-bottom: 1px solid #e5e5e5;
         position: sticky;
         top: 0;
         z-index: 100;
@@ -70,6 +70,7 @@
         font-weight: 700;
         margin-top: 80px;
         margin-bottom: 40px;
+        color: #111;
     }
 
     /* ===== Cards grid ===== */
@@ -83,18 +84,18 @@
     }
 
     .card {
-        background: #fff;
+        background: #ffffff; /* fundo branco para contraste */
         border-radius: 14px;
         padding: 30px 25px;
         text-align: center;
-        border: 1px solid #eee;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        border: 1px solid #e5e5e5;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.06);
         transition: 0.2s;
     }
 
     .card:hover {
         transform: translateY(-4px);
-        box-shadow: 0 6px 26px rgba(0,0,0,0.08);
+        box-shadow: 0 6px 22px rgba(0,0,0,0.10);
     }
 
     .icon {
@@ -107,6 +108,7 @@
         font-size: 18px;
         margin-bottom: 10px;
         font-weight: 700;
+        color: #111;
     }
 
     .card p {
@@ -140,7 +142,7 @@
     footer {
         text-align: center;
         padding: 30px;
-        color: #666;
+        color: #555;
         margin-top: 40px;
         font-size: 14px;
     }
